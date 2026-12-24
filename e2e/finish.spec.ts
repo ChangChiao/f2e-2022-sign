@@ -30,3 +30,13 @@ test("完成後可重新上傳", async ({ page }) => {
   await page.getByText("重新上傳", { exact: true }).click();
   await expect(page.getByRole("button", { name: "選擇檔案" })).toBeVisible();
 });
+
+test("連續下載兩次，頁數相同", async ({ page }) => {
+  await openPdf(page);
+  await finish(page);
+  for (let i = 0; i < 2; i++) {
+    const { buffer } = await download(page);
+    const pages = buffer.toString("latin1").match(/\/Type \/Page\b/g) ?? [];
+    expect(pages.length).toBe(2);
+  }
+});

@@ -79,11 +79,25 @@ test("拖曳移動文字，再用刪除鈕移除", async ({ page }) => {
 
 test("選擇日期後加入 PDF", async ({ page }) => {
   const dialog = await openModal(page, "加入日期");
+  const confirm = dialog.getByRole("button", { name: "確認" });
+  await expect(confirm).toBeDisabled();
   await dialog.getByRole("gridcell").getByRole("button").filter({ hasText: /^15$/ }).click();
   await expect(dialog.getByText(/您選擇的日期為 .*15/)).toBeVisible();
-  await dialog.getByRole("button", { name: "確認" }).click();
+  await confirm.click();
   await expect(dialog).toBeHidden();
   await expectContent(page);
+});
+
+test("手寫簽名的筆跡落在游標位置", async ({ page }) => {
+  const dialog = await openModal(page, "加入簽名");
+  const pad = dialog.locator("canvas#canvas");
+  await drawStroke(page, pad, [50, 60], [200, 60]);
+  const box = (await ink(pad)).box!;
+  expect(Math.abs(box.x - 50)).toBeLessThan(10);
+  expect(Math.abs(box.x + box.w - 200)).toBeLessThan(6);
+  expect(Math.abs(box.y + box.h / 2 - 60)).toBeLessThan(4);
+  // 筆畫粗細為 4px
+  expect(box.h).toBeGreaterThan(2);
 });
 
 test("手寫簽名：換顏色後加入 PDF", async ({ page }) => {

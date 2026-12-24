@@ -26,7 +26,7 @@ const DateSelect = ({ setContent }: DateProps) => {
         onSelect={setSelected}
         footer={footer}
       />
-      <Button mt={4} onClick={handleSubmit}>確認</Button>
+      <Button mt={4} isDisabled={!selected} onClick={handleSubmit}>確認</Button>
     </Flex>
   );
 };
