@@ -20,6 +20,7 @@
 
 - 安裝： `pnpm install`
 - 執行： `pnpm dev`
+- E2E 測試： `pnpm test:e2e`（第一次先執行 `pnpm exec playwright install chromium`）
 
 ## 使用技術
 - 框架： react
