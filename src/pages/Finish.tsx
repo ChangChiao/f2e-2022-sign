@@ -4,11 +4,11 @@ import SharedGoals from "@/assets/images/Shared goals.svg";
 import { useFile } from "@/provider/FileProvider";
 import { useCanvas } from "@/provider/CanvasProvider";
 import { useNavigate } from "react-router-dom";
-const pdf = new jsPDF();
 const Finish = () => {
   const navigate = useNavigate();
   const { file, fileName, sequence } = useFile();
   const downloadPDF = () => {
+    const pdf = new jsPDF();
     sequence.forEach((doc, i) => {
       const width = pdf.internal.pageSize.width;
       const height = pdf.internal.pageSize.height;

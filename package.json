@@ -11,6 +11,7 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
+    "test:e2e": "playwright test",
     "predeploy": "pnpm run build",
     "deploy": "gh-pages -d dist"
   },
@@ -35,8 +36,10 @@
     "vite-plugin-svgr": "^2.2.2"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@svgr/rollup": "^8.1.0",
     "@types/file-size": "^1.0.3",
+    "@types/node": "^22.20.8",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@typescript-eslint/eslint-plugin": "^5.0.0",

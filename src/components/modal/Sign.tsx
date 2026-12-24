@@ -43,7 +43,6 @@ const Sign = ({ setSign, setContent }: SignProps) => {
   // const signImgRef = useRef<HTMLImageElement>(null);
   const isPainting = useRef(false);
   const context = useRef<CanvasRenderingContext2D | null>(null);
-  const canvasSize = useRef<DOMRect | null>(null);
   const [strokeColor, serStrokeColor] = useState('black');
   const history = useRef<HTMLImageElement[]>([]);
   const strokeList = ["black", "blue", "red"];
@@ -69,31 +68,17 @@ const Sign = ({ setSign, setContent }: SignProps) => {
     | React.TouchEvent<HTMLCanvasElement>;
 
   const getPaintPosition = (e: Event) => {
-    const scaleX = canvasRef.current!.width / canvasSize.current!.width;
-    const scaleY = canvasRef.current!.height / canvasSize.current!.height;
-    if (e.nativeEvent instanceof MouseEvent) {
-      return {
-        x:
-          ((e as React.MouseEvent<HTMLCanvasElement>).clientX -
-            canvasSize.current!.left) *
-          scaleX,
-        y:
-          ((e as React.MouseEvent<HTMLCanvasElement>).clientY -
-            canvasSize.current!.top) *
-          scaleY,
-      };
-    } else {
-      return {
-        x:
-          ((e as React.TouchEvent<HTMLCanvasElement>).touches[0].clientX -
-            canvasSize.current!.left) *
-          scaleX,
-        y:
-          ((e as React.TouchEvent<HTMLCanvasElement>).touches[0].clientY -
-            canvasSize.current!.top) *
-          scaleY,
-      };
-    }
+    // 每次重新量測：畫布寬度會隨斷點改變，彈窗開場動畫也會影響位置
+    const canvas = canvasRef.current!;
+    const rect = canvas.getBoundingClientRect();
+    const point =
+      e.nativeEvent instanceof MouseEvent
+        ? (e as React.MouseEvent<HTMLCanvasElement>)
+        : (e as React.TouchEvent<HTMLCanvasElement>).touches[0];
+    return {
+      x: (point.clientX - rect.left) * (canvas.width / rect.width),
+      y: (point.clientY - rect.top) * (canvas.height / rect.height),
+    };
   };
 
   const startPosition = (e: Event) => {
@@ -175,16 +160,17 @@ const Sign = ({ setSign, setContent }: SignProps) => {
     signImgRef.current!.src = window.URL.createObjectURL(signFile.current);
   }, [showSign]);
 
+  // 改變 canvas 寬度會清空畫面與畫筆設定，所以寬度變動後要重新設定
   useEffect(() => {
     const ctx = canvasRef.current!.getContext("2d");
-    canvasSize.current! = canvasRef.current!.getBoundingClientRect()
     if (ctx) {
       ctx.lineWidth = 4;
       ctx.lineCap = "round";
+      ctx.strokeStyle = strokeColor;
     }
     context.current = ctx;
-    
-  }, []);
+    history.current = [];
+  }, [isLargerThanPad]);
   return (
     <Tabs colorScheme={"green"}>
       <TabList>
