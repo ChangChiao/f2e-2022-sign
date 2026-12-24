@@ -10,13 +10,13 @@ importers:
     dependencies:
       '@chakra-ui/react':
         specifier: ^2.10.10
-        version: 2.10.10(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0))(@emotion/styled@11.10.5(@babel/core@7.29.7)(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0))(@types/react@18.0.25)(react@18.2.0))(@types/react@18.0.25)(framer-motion@6.5.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+        version: 2.10.10(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1))(@emotion/styled@11.10.5(@babel/core@7.29.7)(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@emotion/react':
         specifier: ^11
-        version: 11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0)
+        version: 11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1)
       '@emotion/styled':
         specifier: ^11
-        version: 11.10.5(@babel/core@7.29.7)(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0))(@types/react@18.0.25)(react@18.2.0)
+        version: 11.10.5(@babel/core@7.29.7)(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)
       '@fontsource/outfit':
         specifier: ^5.2.8
         version: 5.2.8
@@ -30,8 +30,8 @@ importers:
         specifier: ^5.2.4
         version: 5.2.4
       framer-motion:
-        specifier: ^6
-        version: 6.5.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+        specifier: ^15.0.3
+        version: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       jspdf:
         specifier: ^2.5.1
         version: 2.5.1
@@ -39,26 +39,26 @@ importers:
         specifier: ^4.10.38
         version: 4.10.38
       react:
-        specifier: ^18.2.0
-        version: 18.2.0
+        specifier: ^19.3.1
+        version: 19.3.1
       react-day-picker:
         specifier: ^9.14.0
-        version: 9.14.0(react@18.2.0)
+        version: 9.14.0(react@19.3.1)
       react-dom:
-        specifier: ^18.2.0
-        version: 18.2.0(react@18.2.0)
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
       react-dropzone:
         specifier: ^14.2.3
-        version: 14.2.3(react@18.2.0)
+        version: 14.2.3(react@19.3.1)
       react-hook-form:
         specifier: ^7.79.0
-        version: 7.79.0(react@18.2.0)
+        version: 7.79.0(react@19.3.1)
       react-router-dom:
         specifier: ^7.18.0
-        version: 7.18.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+        version: 7.18.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-toastify:
-        specifier: ^9.1.1
-        version: 9.1.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+        specifier: ^11.2.0
+        version: 11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       vite-plugin-svgr:
         specifier: ^2.2.2
         version: 2.2.2(rollup@2.79.1)(vite@3.2.3)
@@ -70,11 +70,11 @@ importers:
         specifier: ^1.0.3
         version: 1.0.3
       '@types/react':
-        specifier: ^18.0.22
-        version: 18.0.25
+        specifier: ^19.3.4
+        version: 19.3.4
       '@types/react-dom':
-        specifier: ^18.0.7
-        version: 18.0.8
+        specifier: ^19.3.0
+        version: 19.3.0(@types/react@19.3.4)
       '@typescript-eslint/eslint-plugin':
         specifier: ^5.0.0
         version: 5.42.1(@typescript-eslint/parser@5.42.1(eslint@8.27.0)(typescript@5.9.3))(eslint@8.27.0)(typescript@5.9.3)
@@ -733,14 +733,8 @@ packages:
   '@emotion/hash@0.9.0':
     resolution: {integrity: sha512-14FtKiHhy2QoPIzdTcvh//8OyBlknNs2nXRwIhG904opCby3l+9Xaf/wuPvICBF0rc1ZCNBd3nKe9cd2mecVkQ==}
 
-  '@emotion/is-prop-valid@0.8.8':
-    resolution: {integrity: sha512-u5WtneEAr5IDG2Wv65yhunPSMLIpuKsbuOktRojfrEiEvRyC85LgPMZI63cr7NUqT8ZIGdSVg8ZKGxIug4lXcA==}
-
   '@emotion/is-prop-valid@1.2.0':
     resolution: {integrity: sha512-3aDpDprjM0AwaxGE09bOPkNxHpBd+kA6jty3RnaEXdweX1DF1U3VQpPYb0g1IStAuK7SVQ1cy+bNBBKp4W3Fjg==}
-
-  '@emotion/memoize@0.7.4':
-    resolution: {integrity: sha512-Ja/Vfqe3HpuzRsG1oBtWTHk2PGZ7GR+2Vz5iYGelAw8dx32K0y7PjVuxK6z1nMpZOqAFsRUPCkK1YjJ56qJlgw==}
 
   '@emotion/memoize@0.8.0':
     resolution: {integrity: sha512-G/YwXTkv7Den9mXDO7AhLWkE3q+I92B+VqAE+dYG4NGPaHZGvt3G8Q0p9vmE+sq7rTGphUbAvmQ9YpbfMQGGlA==}
@@ -841,24 +835,6 @@ packages:
   '@mapbox/node-pre-gyp@1.0.10':
     resolution: {integrity: sha512-4ySo4CjzStuprMwk35H5pPbkymjv1SF3jGLj6rAHp/xT/RF7TL7bd9CTm1xDY49K2qF7jmR/g7k+SkLETP6opA==}
     hasBin: true
-
-  '@motionone/animation@10.14.0':
-    resolution: {integrity: sha512-h+1sdyBP8vbxEBW5gPFDnj+m2DCqdlAuf2g6Iafb1lcMnqjsRXWlPw1AXgvUMXmreyhqmPbJqoNfIKdytampRQ==}
-
-  '@motionone/dom@10.12.0':
-    resolution: {integrity: sha512-UdPTtLMAktHiqV0atOczNYyDd/d8Cf5fFsd1tua03PqTwwCe/6lwhLSQ8a7TbnQ5SN0gm44N1slBfj+ORIhrqw==}
-
-  '@motionone/easing@10.14.0':
-    resolution: {integrity: sha512-2vUBdH9uWTlRbuErhcsMmt1jvMTTqvGmn9fHq8FleFDXBlHFs5jZzHJT9iw+4kR1h6a4SZQuCf72b9ji92qNYA==}
-
-  '@motionone/generators@10.14.0':
-    resolution: {integrity: sha512-6kRHezoFfIjFN7pPpaxmkdZXD36tQNcyJe3nwVqwJ+ZfC0e3rFmszR8kp9DEVFs9QL/akWjuGPSLBI1tvz+Vjg==}
-
-  '@motionone/types@10.14.0':
-    resolution: {integrity: sha512-3bNWyYBHtVd27KncnJLhksMFQ5o2MSdk1cA/IZqsHtA9DnRM1SYgN01CTcJ8Iw8pCXF5Ocp34tyAjY7WRpOJJQ==}
-
-  '@motionone/utils@10.14.0':
-    resolution: {integrity: sha512-sLWBLPzRqkxmOTRzSaD3LFQXCPHvDzyHJ1a3VP9PRzBxyVd2pv51/gMOsdAcxQ9n+MIeGJnxzXBYplUHKj4jkw==}
 
   '@napi-rs/canvas-android-arm64@0.1.100':
     resolution: {integrity: sha512-hjhCKhntPv9+t4ckHymdx0phYNcVW+GKQR6Lzw2zE+pOVjOplSmtx9nNNknTjbEDLcuLZqA1y8ufKg1XfgftzQ==}
@@ -1128,20 +1104,16 @@ packages:
   '@types/parse-json@4.0.0':
     resolution: {integrity: sha512-//oorEZjL6sbPcKUaCdIGlIUeH26mgzimjBB77G6XRgnDl/L5wOnpyBGRe/Mmf5CVW3PwEBE1NjiMZ/ssFh4wA==}
 
-  '@types/prop-types@15.7.5':
-    resolution: {integrity: sha512-JCB8C6SnDoQf0cNycqd/35A7MjcnK+ZTqE7judS6o7utxUCg6imJg3QK2qzHKszlTjcj2cn+NwMB2i96ubpj7w==}
-
   '@types/raf@3.4.0':
     resolution: {integrity: sha512-taW5/WYqo36N7V39oYyHP9Ipfd5pNFvGTIQsNGj86xV88YQ7GnI30/yMfKDF7Zgin0m3e+ikX88FvImnK4RjGw==}
 
-  '@types/react-dom@18.0.8':
-    resolution: {integrity: sha512-C3GYO0HLaOkk9dDAz3Dl4sbe4AKUGTCfFIZsz3n/82dPNN8Du533HzKatDxeUYWu24wJgMP1xICqkWk1YOLOIw==}
+  '@types/react-dom@19.3.0':
+    resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
+    peerDependencies:
+      '@types/react': ^19.3.0
 
-  '@types/react@18.0.25':
-    resolution: {integrity: sha512-xD6c0KDT4m7n9uD4ZHi02lzskaiqcBxf4zi+tXZY98a04wvc0hi/TcCPC2FOESZi51Nd7tlUeOJY8RofL799/g==}
-
-  '@types/scheduler@0.16.2':
-    resolution: {integrity: sha512-hppQEBDmlwhFAXKJX2KnWLYu5yMfi91yazPb2l+lbJiwW+wdo1gNeRA+3RgNSO39WYX2euey41KEwnqesU2Jew==}
+  '@types/react@19.3.4':
+    resolution: {integrity: sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==}
 
   '@types/semver@7.3.13':
     resolution: {integrity: sha512-21cFJr9z3g5dW8B0CVI9g2O9beqaThGQ6ZFBqHfwhzLDKUxaqTIy3vnfah/UPkfOiF2pLq+tGz+W8RyCskuslw==}
@@ -1437,8 +1409,8 @@ packages:
     resolution: {integrity: sha512-bIomtDF5KGpdogkLd9VspvFzk9KfpyyGlS8YFVZl7TGPBHL5snIOnxeshwVgPteQ9b4Eydl+pVbIyE1DcvCWgQ==}
     engines: {node: '>=10'}
 
-  clsx@1.2.1:
-    resolution: {integrity: sha512-EcR6r5a8bj6pu3ycsa/E/cKVGuTgZJZdsyUYHOksG/UHIiKfjxzRxYJpyVBwYaQeOvghal9fcc4PidlgzugAQg==}
+  clsx@2.1.1:
+    resolution: {integrity: sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==}
     engines: {node: '>=6'}
 
   color-convert@2.0.1:
@@ -2081,14 +2053,19 @@ packages:
     resolution: {integrity: sha512-ETEklSGi5t0QMZuiXoA/Q6vcnxcLQP5vdugSpuAyi6SVGi2clPPp+xgEhuMaHC+zGgn31Kd235W35f7Hykkaww==}
     engines: {node: '>= 6'}
 
-  framer-motion@6.5.1:
-    resolution: {integrity: sha512-o1BGqqposwi7cgDrtg0dNONhkmPsUFDaLcKXigzuTFC5x58mE8iyTazxSudFzmT6MEyJKfjjU8ItoMe3W+3fiw==}
+  framer-motion@15.0.3:
+    resolution: {integrity: sha512-JTZdDOaGU8bSoBSuZfgd6ChDjS69q3ikNblzl0BCzYAT54thl14AO3/l8vzJDZljazP1/Kf7AviquG89TkpJVA==}
     peerDependencies:
-      react: '>=16.8 || ^17.0.0 || ^18.0.0'
-      react-dom: '>=16.8 || ^17.0.0 || ^18.0.0'
-
-  framesync@6.0.1:
-    resolution: {integrity: sha512-fUY88kXvGiIItgNC7wcTOl0SNRCVXMKSWW2Yzfmn7EKNc+MpCzcz9DhdHcdjbrtN3c6R4H5dTY2jiCpPdysEjA==}
+      react: ^18.0.0 || ^19.0.0
+      react-dom: ^18.0.0 || ^19.0.0
+      remix: ^3.1.0
+    peerDependenciesMeta:
+      react:
+        optional: true
+      react-dom:
+        optional: true
+      remix:
+        optional: true
 
   framesync@6.1.2:
     resolution: {integrity: sha512-jBTqhX6KaQVDyus8muwZbBeGGP0XgujBRbQ7gM7BRdS3CadCZIHiawyzYLnafYcvZIh5j8WE7cxZKFn7dXhu9g==}
@@ -2215,9 +2192,6 @@ packages:
   hasown@2.0.4:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
-
-  hey-listen@1.0.8:
-    resolution: {integrity: sha512-COpmrF2NOg4TBWUJ5UVyaCU2A88wEMkUPK4hNqyCkqHbxT92BbvfjoSozkAIIm6XhicGlJHhFdullInrdhwU8Q==}
 
   hoist-non-react-statics@3.3.2:
     resolution: {integrity: sha512-/gGivxi8JPKWNm/W0jSmzcMPpfpPLc3dY/6GxhX2hQ9iGj3aDfklV4ET7NjKpSinLpJ5vafa9iiGIEZg10SfBw==}
@@ -2544,6 +2518,12 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
+  motion-dom@15.0.3:
+    resolution: {integrity: sha512-eqM+FHP/Xs49ZkeDbb6FTUeq/XETWiUgKESk5eMRhPYU2F0rg9plGEjMDw9q6+5GNSHjtl8VeOVJdCfHF5qsRQ==}
+
+  motion-utils@15.0.0:
+    resolution: {integrity: sha512-n1UOgSR8ec3XouH9/QG9JCPYgnzzETEAYtbb1CzMHgm2n2hz+udAY30PzyecDOsSBd8Mh7ZdOq3VwyqQieAnFg==}
+
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
 
@@ -2715,9 +2695,6 @@ packages:
     resolution: {integrity: sha512-HRDzbaKjC+AOWVXxAU/x54COGeIv9eb+6CkDSQoNTt4XyWoIJvuPsXizxu/Fr23EiekbtZwmh1IcIG/l/a10GQ==}
     engines: {node: '>=8'}
 
-  popmotion@11.0.3:
-    resolution: {integrity: sha512-Y55FLdj3UxkR7Vl3s7Qr4e9m0onSnP8W7d/xQLsoJM40vs6UKHFdygs6SWryasTZYqugMjm3BepCF4CWXDiHgA==}
-
   possible-typed-array-names@1.1.0:
     resolution: {integrity: sha512-/+5VFTchJDoVj3bhoqi6UeymcD00DAwb1nJwamzPvHEszJ4FpF6SNNbUbOS8yI56qHzdV8eK0qEfOSiodkTdxg==}
     engines: {node: '>= 0.4'}
@@ -2764,10 +2741,10 @@ packages:
     peerDependencies:
       react: '>=16.8.0'
 
-  react-dom@18.2.0:
-    resolution: {integrity: sha512-6IMTriUmvsjHUjNtEDudZfuDQUoWXVxKHhlEGSk81n4YFS+r/Kl99wXiwlVXtPBtJenozv2P+hxDsw9eA7Xo6g==}
+  react-dom@19.3.1:
+    resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==}
     peerDependencies:
-      react: ^18.2.0
+      react: ^19.3.1
 
   react-dropzone@14.2.3:
     resolution: {integrity: sha512-O3om8I+PkFKbxCukfIR3QAGftYXDZfOE2N1mr/7qebQJHs7U+/RSL/9xomJNpRg9kM5h9soQSdf0Gc7OHF5Fug==}
@@ -2847,14 +2824,14 @@ packages:
       '@types/react':
         optional: true
 
-  react-toastify@9.1.1:
-    resolution: {integrity: sha512-pkFCla1z3ve045qvjEmn2xOJOy4ZciwRXm1oMPULVkELi5aJdHCN/FHnuqXq8IwGDLB7PPk2/J6uP9D8ejuiRw==}
+  react-toastify@11.2.0:
+    resolution: {integrity: sha512-lznu1N00MfEv4p9vGWNVqCfDQ3DxScDAZTFk6STMsEcLcRZKT4PCO0JxsNduGN7LJPBSkXXs/YuLydjh650T7Q==}
     peerDependencies:
-      react: '>=16'
-      react-dom: '>=16'
+      react: ^18 || ^19
+      react-dom: ^18 || ^19
 
-  react@18.2.0:
-    resolution: {integrity: sha512-/3IjMdb2L9QbBdWiW5e3P2/npwMBaU9mHCSCUzNln0ZCYbcfTsGbTJrU/kGemdH2IWmB2ioZ+zkxtmq6g09fGQ==}
+  react@19.3.1:
+    resolution: {integrity: sha512-QNhWdt7nrgVWWQG58QuGsAR3jv3Hbe4mb4vz7w2csnHavciZJgda1CPNaldF6eVxv90ud3jUXpKlHL69gO38yw==}
     engines: {node: '>=0.10.0'}
 
   readable-stream@3.6.0:
@@ -2958,8 +2935,8 @@ packages:
     resolution: {integrity: sha512-5LBh1Tls8c9xgGjw3QrMwETmTMVk0oFgvrFSvWx62llR2hcEInrKNZ2GZCCuuy2lvWrdl5jhbpeqc5hRYKFOcw==}
     engines: {node: '>=10'}
 
-  scheduler@0.23.0:
-    resolution: {integrity: sha512-CtuThmgHNg7zIZWAXi3AsyIzA3n4xx7aNyjwC2VJldO2LMVDhFK+63xGqq6CsJH4rTAt6/M+N4GhZiDYPx9eUw==}
+  scheduler@0.28.0:
+    resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
 
   semver@6.3.1:
     resolution: {integrity: sha512-BR7VvDCVHO+q2xBEWskxS6DJE1qRnb7DxzUrogb71CWoSficBxYsiAGd+Kl0mmq/MprG9yArRkyrQxTO6XjMzA==}
@@ -3093,9 +3070,6 @@ packages:
   strip-outer@1.0.1:
     resolution: {integrity: sha512-k55yxKHwaXnpYGsOzg4Vl8+tDrWylxDEpknGjhTiZB8dFRU5rTo9CAzeycivxV3s+zlTKwrs6WxMxR95n26kwg==}
     engines: {node: '>=0.10.0'}
-
-  style-value-types@5.0.0:
-    resolution: {integrity: sha512-08yq36Ikn4kx4YU6RD7jWEv27v4V+PUsOGa4n/as8Et3CuODMJQ00ENeAVXAeydX4Z2j1XHZF1K2sX4mGl18fA==}
 
   stylis@4.1.3:
     resolution: {integrity: sha512-GP6WDNWf+o403jrEp9c5jibKavrtLW+/qYGhFxFrG8maXhwTBI7gLLhiBb0o7uFccWN+EOS9aMO6cGHWAO07OA==}
@@ -4159,64 +4133,64 @@ snapshots:
 
   '@chakra-ui/anatomy@2.3.6': {}
 
-  '@chakra-ui/hooks@2.4.6(react@18.2.0)':
+  '@chakra-ui/hooks@2.4.6(react@19.3.1)':
     dependencies:
-      '@chakra-ui/utils': 2.2.6(react@18.2.0)
+      '@chakra-ui/utils': 2.2.6(react@19.3.1)
       '@zag-js/element-size': 0.31.1
       copy-to-clipboard: 3.3.3
       framesync: 6.1.2
-      react: 18.2.0
+      react: 19.3.1
 
-  '@chakra-ui/react@2.10.10(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0))(@emotion/styled@11.10.5(@babel/core@7.29.7)(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0))(@types/react@18.0.25)(react@18.2.0))(@types/react@18.0.25)(framer-motion@6.5.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
+  '@chakra-ui/react@2.10.10(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1))(@emotion/styled@11.10.5(@babel/core@7.29.7)(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@chakra-ui/hooks': 2.4.6(react@18.2.0)
-      '@chakra-ui/styled-system': 2.12.5(react@18.2.0)
-      '@chakra-ui/theme': 3.4.10(@chakra-ui/styled-system@2.12.5(react@18.2.0))(react@18.2.0)
-      '@chakra-ui/utils': 2.2.6(react@18.2.0)
-      '@emotion/react': 11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0)
-      '@emotion/styled': 11.10.5(@babel/core@7.29.7)(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0))(@types/react@18.0.25)(react@18.2.0)
+      '@chakra-ui/hooks': 2.4.6(react@19.3.1)
+      '@chakra-ui/styled-system': 2.12.5(react@19.3.1)
+      '@chakra-ui/theme': 3.4.10(@chakra-ui/styled-system@2.12.5(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/utils': 2.2.6(react@19.3.1)
+      '@emotion/react': 11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1)
+      '@emotion/styled': 11.10.5(@babel/core@7.29.7)(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)
       '@popperjs/core': 2.11.8
       '@zag-js/focus-visible': 0.31.1
       aria-hidden: 1.2.6
-      framer-motion: 6.5.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
-      react: 18.2.0
-      react-dom: 18.2.0(react@18.2.0)
+      framer-motion: 15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
       react-fast-compare: 3.2.2
-      react-focus-lock: 2.13.7(@types/react@18.0.25)(react@18.2.0)
-      react-remove-scroll: 2.7.2(@types/react@18.0.25)(react@18.2.0)
+      react-focus-lock: 2.13.7(@types/react@19.3.4)(react@19.3.1)
+      react-remove-scroll: 2.7.2(@types/react@19.3.4)(react@19.3.1)
     transitivePeerDependencies:
       - '@types/react'
 
-  '@chakra-ui/styled-system@2.12.5(react@18.2.0)':
+  '@chakra-ui/styled-system@2.12.5(react@19.3.1)':
     dependencies:
-      '@chakra-ui/utils': 2.2.6(react@18.2.0)
+      '@chakra-ui/utils': 2.2.6(react@19.3.1)
       csstype: 3.2.3
     transitivePeerDependencies:
       - react
 
-  '@chakra-ui/theme-tools@2.2.10(@chakra-ui/styled-system@2.12.5(react@18.2.0))(react@18.2.0)':
+  '@chakra-ui/theme-tools@2.2.10(@chakra-ui/styled-system@2.12.5(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@chakra-ui/anatomy': 2.3.6
-      '@chakra-ui/styled-system': 2.12.5(react@18.2.0)
-      '@chakra-ui/utils': 2.2.6(react@18.2.0)
+      '@chakra-ui/styled-system': 2.12.5(react@19.3.1)
+      '@chakra-ui/utils': 2.2.6(react@19.3.1)
       color2k: 2.0.3
     transitivePeerDependencies:
       - react
 
-  '@chakra-ui/theme@3.4.10(@chakra-ui/styled-system@2.12.5(react@18.2.0))(react@18.2.0)':
+  '@chakra-ui/theme@3.4.10(@chakra-ui/styled-system@2.12.5(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@chakra-ui/anatomy': 2.3.6
-      '@chakra-ui/styled-system': 2.12.5(react@18.2.0)
-      '@chakra-ui/theme-tools': 2.2.10(@chakra-ui/styled-system@2.12.5(react@18.2.0))(react@18.2.0)
-      '@chakra-ui/utils': 2.2.6(react@18.2.0)
+      '@chakra-ui/styled-system': 2.12.5(react@19.3.1)
+      '@chakra-ui/theme-tools': 2.2.10(@chakra-ui/styled-system@2.12.5(react@19.3.1))(react@19.3.1)
+      '@chakra-ui/utils': 2.2.6(react@19.3.1)
     transitivePeerDependencies:
       - react
 
-  '@chakra-ui/utils@2.2.6(react@18.2.0)':
+  '@chakra-ui/utils@2.2.6(react@19.3.1)':
     dependencies:
       '@types/lodash.mergewith': 4.6.9
       lodash.mergewith: 4.6.2
-      react: 18.2.0
+      react: 19.3.1
 
   '@date-fns/tz@1.5.0': {}
 
@@ -4248,34 +4222,26 @@ snapshots:
 
   '@emotion/hash@0.9.0': {}
 
-  '@emotion/is-prop-valid@0.8.8':
-    dependencies:
-      '@emotion/memoize': 0.7.4
-    optional: true
-
   '@emotion/is-prop-valid@1.2.0':
     dependencies:
       '@emotion/memoize': 0.8.0
 
-  '@emotion/memoize@0.7.4':
-    optional: true
-
   '@emotion/memoize@0.8.0': {}
 
-  '@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0)':
+  '@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.20.1
       '@emotion/babel-plugin': 11.10.5(@babel/core@7.29.7)
       '@emotion/cache': 11.10.5
       '@emotion/serialize': 1.1.1
-      '@emotion/use-insertion-effect-with-fallbacks': 1.0.0(react@18.2.0)
+      '@emotion/use-insertion-effect-with-fallbacks': 1.0.0(react@19.3.1)
       '@emotion/utils': 1.2.0
       '@emotion/weak-memoize': 0.3.0
       hoist-non-react-statics: 3.3.2
-      react: 18.2.0
+      react: 19.3.1
     optionalDependencies:
       '@babel/core': 7.29.7
-      '@types/react': 18.0.25
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - supports-color
 
@@ -4289,27 +4255,27 @@ snapshots:
 
   '@emotion/sheet@1.2.1': {}
 
-  '@emotion/styled@11.10.5(@babel/core@7.29.7)(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0))(@types/react@18.0.25)(react@18.2.0)':
+  '@emotion/styled@11.10.5(@babel/core@7.29.7)(@emotion/react@11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1))(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.20.1
       '@emotion/babel-plugin': 11.10.5(@babel/core@7.29.7)
       '@emotion/is-prop-valid': 1.2.0
-      '@emotion/react': 11.10.5(@babel/core@7.29.7)(@types/react@18.0.25)(react@18.2.0)
+      '@emotion/react': 11.10.5(@babel/core@7.29.7)(@types/react@19.3.4)(react@19.3.1)
       '@emotion/serialize': 1.1.1
-      '@emotion/use-insertion-effect-with-fallbacks': 1.0.0(react@18.2.0)
+      '@emotion/use-insertion-effect-with-fallbacks': 1.0.0(react@19.3.1)
       '@emotion/utils': 1.2.0
-      react: 18.2.0
+      react: 19.3.1
     optionalDependencies:
       '@babel/core': 7.29.7
-      '@types/react': 18.0.25
+      '@types/react': 19.3.4
     transitivePeerDependencies:
       - supports-color
 
   '@emotion/unitless@0.8.0': {}
 
-  '@emotion/use-insertion-effect-with-fallbacks@1.0.0(react@18.2.0)':
+  '@emotion/use-insertion-effect-with-fallbacks@1.0.0(react@19.3.1)':
     dependencies:
-      react: 18.2.0
+      react: 19.3.1
 
   '@emotion/utils@1.2.0': {}
 
@@ -4383,41 +4349,6 @@ snapshots:
       - encoding
       - supports-color
     optional: true
-
-  '@motionone/animation@10.14.0':
-    dependencies:
-      '@motionone/easing': 10.14.0
-      '@motionone/types': 10.14.0
-      '@motionone/utils': 10.14.0
-      tslib: 2.4.1
-
-  '@motionone/dom@10.12.0':
-    dependencies:
-      '@motionone/animation': 10.14.0
-      '@motionone/generators': 10.14.0
-      '@motionone/types': 10.14.0
-      '@motionone/utils': 10.14.0
-      hey-listen: 1.0.8
-      tslib: 2.4.1
-
-  '@motionone/easing@10.14.0':
-    dependencies:
-      '@motionone/utils': 10.14.0
-      tslib: 2.4.1
-
-  '@motionone/generators@10.14.0':
-    dependencies:
-      '@motionone/types': 10.14.0
-      '@motionone/utils': 10.14.0
-      tslib: 2.4.1
-
-  '@motionone/types@10.14.0': {}
-
-  '@motionone/utils@10.14.0':
-    dependencies:
-      '@motionone/types': 10.14.0
-      hey-listen: 1.0.8
-      tslib: 2.4.1
 
   '@napi-rs/canvas-android-arm64@0.1.100':
     optional: true
@@ -4670,22 +4601,16 @@ snapshots:
 
   '@types/parse-json@4.0.0': {}
 
-  '@types/prop-types@15.7.5': {}
-
   '@types/raf@3.4.0':
     optional: true
 
-  '@types/react-dom@18.0.8':
+  '@types/react-dom@19.3.0(@types/react@19.3.4)':
     dependencies:
-      '@types/react': 18.0.25
+      '@types/react': 19.3.4
 
-  '@types/react@18.0.25':
+  '@types/react@19.3.4':
     dependencies:
-      '@types/prop-types': 15.7.5
-      '@types/scheduler': 0.16.2
-      csstype: 3.1.1
-
-  '@types/scheduler@0.16.2': {}
+      csstype: 3.2.3
 
   '@types/semver@7.3.13': {}
 
@@ -5056,7 +4981,7 @@ snapshots:
   chownr@2.0.0:
     optional: true
 
-  clsx@1.2.1: {}
+  clsx@2.1.1: {}
 
   color-convert@2.0.1:
     dependencies:
@@ -5809,22 +5734,13 @@ snapshots:
       mime-types: 2.1.35
     optional: true
 
-  framer-motion@6.5.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
+  framer-motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@motionone/dom': 10.12.0
-      framesync: 6.0.1
-      hey-listen: 1.0.8
-      popmotion: 11.0.3
-      react: 18.2.0
-      react-dom: 18.2.0(react@18.2.0)
-      style-value-types: 5.0.0
-      tslib: 2.4.1
+      motion-dom: 15.0.3
+      motion-utils: 15.0.0
     optionalDependencies:
-      '@emotion/is-prop-valid': 0.8.8
-
-  framesync@6.0.1:
-    dependencies:
-      tslib: 2.4.1
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
 
   framesync@6.1.2:
     dependencies:
@@ -5983,8 +5899,6 @@ snapshots:
   hasown@2.0.4:
     dependencies:
       function-bind: 1.1.2
-
-  hey-listen@1.0.8: {}
 
   hoist-non-react-statics@3.3.2:
     dependencies:
@@ -6357,6 +6271,12 @@ snapshots:
   mkdirp@1.0.4:
     optional: true
 
+  motion-dom@15.0.3:
+    dependencies:
+      motion-utils: 15.0.0
+
+  motion-utils@15.0.0: {}
+
   ms@2.1.3: {}
 
   nan@2.17.0:
@@ -6537,13 +6457,6 @@ snapshots:
     dependencies:
       find-up: 4.1.0
 
-  popmotion@11.0.3:
-    dependencies:
-      framesync: 6.0.1
-      hey-listen: 1.0.8
-      style-value-types: 5.0.0
-      tslib: 2.4.1
-
   possible-typed-array-names@1.1.0: {}
 
   postcss@8.4.19:
@@ -6578,104 +6491,101 @@ snapshots:
       performance-now: 2.1.0
     optional: true
 
-  react-clientside-effect@1.2.8(react@18.2.0):
+  react-clientside-effect@1.2.8(react@19.3.1):
     dependencies:
       '@babel/runtime': 7.20.1
-      react: 18.2.0
+      react: 19.3.1
 
-  react-day-picker@9.14.0(react@18.2.0):
+  react-day-picker@9.14.0(react@19.3.1):
     dependencies:
       '@date-fns/tz': 1.5.0
       '@tabby_ai/hijri-converter': 1.0.5
       date-fns: 4.4.0
       date-fns-jalali: 4.1.0-0
-      react: 18.2.0
+      react: 19.3.1
 
-  react-dom@18.2.0(react@18.2.0):
+  react-dom@19.3.1(react@19.3.1):
     dependencies:
-      loose-envify: 1.4.0
-      react: 18.2.0
-      scheduler: 0.23.0
+      react: 19.3.1
+      scheduler: 0.28.0
 
-  react-dropzone@14.2.3(react@18.2.0):
+  react-dropzone@14.2.3(react@19.3.1):
     dependencies:
       attr-accept: 2.2.2
       file-selector: 0.6.0
       prop-types: 15.8.1
-      react: 18.2.0
+      react: 19.3.1
 
   react-fast-compare@3.2.2: {}
 
-  react-focus-lock@2.13.7(@types/react@18.0.25)(react@18.2.0):
+  react-focus-lock@2.13.7(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       '@babel/runtime': 7.20.1
       focus-lock: 1.3.6
       prop-types: 15.8.1
-      react: 18.2.0
-      react-clientside-effect: 1.2.8(react@18.2.0)
-      use-callback-ref: 1.3.3(@types/react@18.0.25)(react@18.2.0)
-      use-sidecar: 1.1.3(@types/react@18.0.25)(react@18.2.0)
+      react: 19.3.1
+      react-clientside-effect: 1.2.8(react@19.3.1)
+      use-callback-ref: 1.3.3(@types/react@19.3.4)(react@19.3.1)
+      use-sidecar: 1.1.3(@types/react@19.3.4)(react@19.3.1)
     optionalDependencies:
-      '@types/react': 18.0.25
+      '@types/react': 19.3.4
 
-  react-hook-form@7.79.0(react@18.2.0):
+  react-hook-form@7.79.0(react@19.3.1):
     dependencies:
-      react: 18.2.0
+      react: 19.3.1
 
   react-is@16.13.1: {}
 
   react-refresh@0.14.0: {}
 
-  react-remove-scroll-bar@2.3.8(@types/react@18.0.25)(react@18.2.0):
+  react-remove-scroll-bar@2.3.8(@types/react@19.3.4)(react@19.3.1):
     dependencies:
-      react: 18.2.0
-      react-style-singleton: 2.2.3(@types/react@18.0.25)(react@18.2.0)
+      react: 19.3.1
+      react-style-singleton: 2.2.3(@types/react@19.3.4)(react@19.3.1)
       tslib: 2.4.1
     optionalDependencies:
-      '@types/react': 18.0.25
+      '@types/react': 19.3.4
 
-  react-remove-scroll@2.7.2(@types/react@18.0.25)(react@18.2.0):
+  react-remove-scroll@2.7.2(@types/react@19.3.4)(react@19.3.1):
     dependencies:
-      react: 18.2.0
-      react-remove-scroll-bar: 2.3.8(@types/react@18.0.25)(react@18.2.0)
-      react-style-singleton: 2.2.3(@types/react@18.0.25)(react@18.2.0)
+      react: 19.3.1
+      react-remove-scroll-bar: 2.3.8(@types/react@19.3.4)(react@19.3.1)
+      react-style-singleton: 2.2.3(@types/react@19.3.4)(react@19.3.1)
       tslib: 2.4.1
-      use-callback-ref: 1.3.3(@types/react@18.0.25)(react@18.2.0)
-      use-sidecar: 1.1.3(@types/react@18.0.25)(react@18.2.0)
+      use-callback-ref: 1.3.3(@types/react@19.3.4)(react@19.3.1)
+      use-sidecar: 1.1.3(@types/react@19.3.4)(react@19.3.1)
     optionalDependencies:
-      '@types/react': 18.0.25
+      '@types/react': 19.3.4
 
-  react-router-dom@7.18.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
+  react-router-dom@7.18.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      react: 18.2.0
-      react-dom: 18.2.0(react@18.2.0)
-      react-router: 7.18.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      react-router: 7.18.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
-  react-router@7.18.0(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
+  react-router@7.18.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       cookie: 1.1.1
-      react: 18.2.0
+      react: 19.3.1
       set-cookie-parser: 2.7.2
     optionalDependencies:
-      react-dom: 18.2.0(react@18.2.0)
+      react-dom: 19.3.1(react@19.3.1)
 
-  react-style-singleton@2.2.3(@types/react@18.0.25)(react@18.2.0):
+  react-style-singleton@2.2.3(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       get-nonce: 1.0.1
-      react: 18.2.0
+      react: 19.3.1
       tslib: 2.4.1
     optionalDependencies:
-      '@types/react': 18.0.25
+      '@types/react': 19.3.4
 
-  react-toastify@9.1.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0):
+  react-toastify@11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      clsx: 1.2.1
-      react: 18.2.0
-      react-dom: 18.2.0(react@18.2.0)
+      clsx: 2.1.1
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
 
-  react@18.2.0:
-    dependencies:
-      loose-envify: 1.4.0
+  react@19.3.1: {}
 
   readable-stream@3.6.0:
     dependencies:
@@ -6799,9 +6709,7 @@ snapshots:
       xmlchars: 2.2.0
     optional: true
 
-  scheduler@0.23.0:
-    dependencies:
-      loose-envify: 1.4.0
+  scheduler@0.28.0: {}
 
   semver@6.3.1: {}
 
@@ -6976,11 +6884,6 @@ snapshots:
     dependencies:
       escape-string-regexp: 1.0.5
 
-  style-value-types@5.0.0:
-    dependencies:
-      hey-listen: 1.0.8
-      tslib: 2.4.1
-
   stylis@4.1.3: {}
 
   supports-color@7.2.0:
@@ -7153,20 +7056,20 @@ snapshots:
       requires-port: 1.0.0
     optional: true
 
-  use-callback-ref@1.3.3(@types/react@18.0.25)(react@18.2.0):
+  use-callback-ref@1.3.3(@types/react@19.3.4)(react@19.3.1):
     dependencies:
-      react: 18.2.0
+      react: 19.3.1
       tslib: 2.4.1
     optionalDependencies:
-      '@types/react': 18.0.25
+      '@types/react': 19.3.4
 
-  use-sidecar@1.1.3(@types/react@18.0.25)(react@18.2.0):
+  use-sidecar@1.1.3(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       detect-node-es: 1.1.0
-      react: 18.2.0
+      react: 19.3.1
       tslib: 2.4.1
     optionalDependencies:
-      '@types/react': 18.0.25
+      '@types/react': 19.3.4
 
   util-deprecate@1.0.2:
     optional: true

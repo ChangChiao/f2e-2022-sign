@@ -2,7 +2,7 @@ import { createContext, RefObject, ReactNode, useContext, useRef } from "react";
 import { Canvas } from "fabric/fabric-impl";
 
 interface CanvasContextInterface {
-  canvas: RefObject<Canvas[]> ;
+  canvas: RefObject<Canvas[] | null>;
   getCanvas: () => void;
   setCanvas: (file: Canvas, order: number) => void;
 }
