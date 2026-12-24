@@ -10,7 +10,7 @@ import {
 import { fileToBase64, base64ToFile } from "../utils/converFile";
 import { useCanvas } from "./CanvasProvider";
 interface FileContextInterface {
-  file: RefObject<File>;
+  file: RefObject<File | null>;
   fileName: string;
   sequence: string[];
   totalPages: number;
@@ -22,7 +22,7 @@ interface FileContextInterface {
   saveSequence: (order: number, canvas: Canvas | HTMLCanvasElement) => void;
   getFileName: () => string;
   setFileNameLocal: (name: string) => void;
-  getFile: () => RefObject<File> | null;
+  getFile: () => RefObject<File | null>;
   setFile: (file: File) => void;
   resetFile: () => void;
 }
